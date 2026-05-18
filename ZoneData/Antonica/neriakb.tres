@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://7kvvnxulgfu5"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_vp3le"]
+
+[resource]
+script = ExtResource("1_vp3le")
+short_name = "neriakb"
+zone_name = "Neriak Commons"
+type = 1
+succor_coords = Vector2(3, -500)
+metadata/_custom_type_script = "uid://dpweol3y52603"

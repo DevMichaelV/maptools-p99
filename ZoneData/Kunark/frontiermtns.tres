@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://d1iyra4whr84c"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_6dk3d"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_m05kn"]
+
+[resource]
+script = ExtResource("1_m05kn")
+short_name = "frontiermtns"
+zone_name = "Frontier Mountains"
+continent = 4
+era = 1
+succor_coords = Vector2(-633, -4286)
+level_ranges = Array[String](["25-45"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

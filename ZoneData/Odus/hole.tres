@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://dj4tklvu2k4ru"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_vyamy"]
+
+[resource]
+script = ExtResource("1_vyamy")
+short_name = "hole"
+zone_name = "The Hole"
+continent = 2
+type = 1
+succor_coords = Vector2(640, -1050)
+level_min = 39
+level_max = 56
+metadata/_custom_type_script = "uid://dpweol3y52603"

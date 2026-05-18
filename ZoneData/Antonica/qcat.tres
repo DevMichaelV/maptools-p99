@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://ctbrmdqlpv44k"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_epijt"]
+
+[resource]
+script = ExtResource("1_epijt")
+short_name = "qcat"
+zone_name = "Qeynos Aqueducts"
+type = 1
+succor_coords = Vector2(214, -315)
+level_max = 38
+metadata/_custom_type_script = "uid://dpweol3y52603"

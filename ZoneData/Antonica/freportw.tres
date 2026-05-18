@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://busaeq4wkuxre"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_quc22"]
+
+[resource]
+script = ExtResource("1_quc22")
+short_name = "freportw"
+zone_name = "West Freeport"
+succor_coords = Vector2(335, 181)
+metadata/_custom_type_script = "uid://dpweol3y52603"

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://bh1542p0s6vo5"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_jfb67"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="2_ts4hf"]
+
+[resource]
+script = ExtResource("2_ts4hf")
+short_name = "hateplane"
+zone_name = "Plane of Hate"
+continent = 3
+succor_coords = Vector2(-375, -354)
+level_ranges = Array[String](["48+"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

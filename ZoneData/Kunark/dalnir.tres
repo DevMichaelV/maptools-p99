@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://dtc60le0abat0"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_ccmf2"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_x68qt"]
+
+[resource]
+script = ExtResource("1_x68qt")
+short_name = "dalnir"
+zone_name = "Dalnir"
+continent = 4
+era = 1
+type = 1
+succor_coords = Vector2(8, 90)
+level_ranges = Array[String](["25-35+"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

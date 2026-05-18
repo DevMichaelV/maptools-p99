@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://del8mle8cve4f"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_18jlo"]
+
+[resource]
+script = ExtResource("1_18jlo")
+short_name = "stonebrunt"
+zone_name = "Stonebrunt Mountains"
+continent = 2
+succor_coords = Vector2(-3427, -1643)
+level_min = 14
+level_max = 46
+metadata/_custom_type_script = "uid://dpweol3y52603"

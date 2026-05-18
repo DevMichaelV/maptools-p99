@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://hlubs47tu6ym"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_84j8u"]
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_l5pyd"]
+
+[resource]
+script = ExtResource("1_84j8u")
+short_name = "arena"
+zone_name = "The Arena"
+succor_coords = Vector2(-41, 461)
+metadata/_custom_type_script = "uid://dpweol3y52603"

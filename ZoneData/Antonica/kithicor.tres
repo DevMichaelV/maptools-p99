@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://cxrbva0yw08te"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_33l2g"]
+
+[resource]
+script = ExtResource("1_33l2g")
+short_name = "kithicor"
+zone_name = "Kithicor Forest"
+succor_coords = Vector2(1889, 3828)
+level_max = 50
+metadata/_custom_type_script = "uid://dpweol3y52603"

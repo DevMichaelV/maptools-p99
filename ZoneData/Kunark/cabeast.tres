@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://0h1j0tyn4ye"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_f2v36"]
+
+[resource]
+script = ExtResource("1_f2v36")
+short_name = "cabeast"
+zone_name = "Cabilis East"
+continent = 4
+era = 1
+succor_coords = Vector2(1362, -417)
+metadata/_custom_type_script = "uid://dpweol3y52603"

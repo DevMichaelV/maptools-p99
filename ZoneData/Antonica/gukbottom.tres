@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://1wdj4xg8yohc"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_j2kpe"]
+
+[resource]
+script = ExtResource("1_j2kpe")
+short_name = "gukbottom"
+zone_name = "Lower Guk"
+type = 1
+succor_coords = Vector2(1197, -217)
+level_min = 30
+level_max = 50
+metadata/_custom_type_script = "uid://dpweol3y52603"

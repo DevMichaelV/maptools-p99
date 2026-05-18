@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://cb23eera2uyk7"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_u5c7y"]
+
+[resource]
+script = ExtResource("1_u5c7y")
+short_name = "nektulos"
+zone_name = "Nektulos Forest"
+succor_coords = Vector2(2055, -701)
+level_max = 30
+metadata/_custom_type_script = "uid://dpweol3y52603"

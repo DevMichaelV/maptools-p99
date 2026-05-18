@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://6qfk88wyfkte"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_emfyg"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_is4hk"]
+
+[resource]
+script = ExtResource("1_is4hk")
+short_name = "fieldofbone"
+zone_name = "Field of Bone"
+continent = 4
+era = 1
+respawn_time = 400
+succor_coords = Vector2(-1684, 1617)
+level_ranges = Array[String](["1-50+"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

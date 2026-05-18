@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://b2lgv8o1duq5n"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_c055w"]
+
+[resource]
+script = ExtResource("1_c055w")
+short_name = "kerraridge"
+zone_name = "Kerra Island"
+continent = 2
+succor_coords = Vector2(474, -860)
+level_min = 15
+level_max = 25
+metadata/_custom_type_script = "uid://dpweol3y52603"

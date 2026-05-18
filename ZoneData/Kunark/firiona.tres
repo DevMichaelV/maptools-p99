@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://c4mgyjtalm0a4"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_dyda5"]
+
+[resource]
+script = ExtResource("1_dyda5")
+short_name = "firiona"
+zone_name = "Firiona Vie"
+continent = 4
+era = 1
+succor_coords = Vector2(-2392, 1440)
+level_min = 25
+level_max = 35
+metadata/_custom_type_script = "uid://dpweol3y52603"

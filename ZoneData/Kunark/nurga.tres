@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://ej221lnv0pas"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_br2qm"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_tuyu3"]
+
+[resource]
+script = ExtResource("1_tuyu3")
+short_name = "nurga"
+zone_name = "Mines of Nurga"
+continent = 4
+era = 1
+type = 1
+respawn_time = 1230
+succor_coords = Vector2(-2000, -1762)
+level_ranges = Array[String](["30-40"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

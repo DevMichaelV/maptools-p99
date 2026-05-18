@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://b3j0i62awm5k7"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_tl13w"]
+
+[resource]
+script = ExtResource("1_tl13w")
+short_name = "cauldron"
+zone_name = "Dagnor's Cauldron"
+continent = 1
+succor_coords = Vector2(2815, 320)
+level_min = 10
+level_max = 25
+metadata/_custom_type_script = "uid://dpweol3y52603"

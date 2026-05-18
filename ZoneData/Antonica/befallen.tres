@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://4ie6onxhgkvo"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_r4lkw"]
+
+[resource]
+script = ExtResource("1_r4lkw")
+short_name = "befallen"
+zone_name = "Befallen"
+type = 1
+succor_coords = Vector2(-75, 35)
+level_min = 7
+level_max = 25
+metadata/_custom_type_script = "uid://dpweol3y52603"

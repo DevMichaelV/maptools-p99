@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://bajkx35fqabav"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_lv5hq"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="2_xjb8o"]
+
+[resource]
+script = ExtResource("2_xjb8o")
+short_name = "greatdivide"
+zone_name = "The Great Divide"
+continent = 5
+era = 2
+respawn_time = 640
+succor_coords = Vector2(-7720, -965)
+level_ranges = Array[String](["30-45"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

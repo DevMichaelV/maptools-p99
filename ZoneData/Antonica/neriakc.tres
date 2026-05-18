@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://51wspopytffy"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_5i5bh"]
+
+[resource]
+script = ExtResource("1_5i5bh")
+short_name = "neriakc"
+zone_name = "Neriak Third Gate"
+type = 1
+succor_coords = Vector2(892, -969)
+metadata/_custom_type_script = "uid://dpweol3y52603"

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://cbm040207ys5j"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_eo2is"]
+
+[resource]
+script = ExtResource("1_eo2is")
+short_name = "paw"
+zone_name = "Splitpaw Lair"
+type = 1
+succor_coords = Vector2(-79, -7)
+level_min = 20
+level_max = 40
+metadata/_custom_type_script = "uid://dpweol3y52603"

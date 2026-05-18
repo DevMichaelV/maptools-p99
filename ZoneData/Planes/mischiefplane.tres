@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://dx4kj0sp0xi1b"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_d3hw6"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="2_lbi60"]
+
+[resource]
+script = ExtResource("2_lbi60")
+short_name = "mischiefplane"
+zone_name = "Plane of Mischief"
+continent = 3
+era = 2
+succor_coords = Vector2(-1410, -395)
+level_ranges = Array[String](["50+"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

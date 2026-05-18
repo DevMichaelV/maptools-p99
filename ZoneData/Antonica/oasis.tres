@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://cfm1dmpqpm27y"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_37uhj"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="2_iec1r"]
+
+[resource]
+script = ExtResource("2_iec1r")
+short_name = "oasis"
+zone_name = "Oasis of Marr"
+respawn_time = 400
+succor_coords = Vector2(490, 903)
+metadata/_custom_type_script = "uid://dpweol3y52603"

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://chv0ae8dli1jp"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_prlm3"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_thmw6"]
+
+[resource]
+script = ExtResource("1_thmw6")
+short_name = "timorous"
+zone_name = "Timorous Deep"
+continent = 4
+era = 1
+respawn_time = 720
+succor_coords = Vector2(-5392, 2194)
+level_ranges = Array[String](["20-55"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

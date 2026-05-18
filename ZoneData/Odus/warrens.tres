@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://c5ll0fhlslfva"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_k2tgu"]
+
+[resource]
+script = ExtResource("1_k2tgu")
+short_name = "warrens"
+zone_name = "The Warrens"
+continent = 2
+type = 1
+succor_coords = Vector2(748, -930)
+level_min = 4
+level_max = 25
+metadata/_custom_type_script = "uid://dpweol3y52603"

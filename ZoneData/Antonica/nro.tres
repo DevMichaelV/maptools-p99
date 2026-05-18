@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://bd2bvc0finpvq"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_4v8ed"]
+
+[resource]
+script = ExtResource("1_4v8ed")
+short_name = "nro"
+zone_name = "Northern Desert of Ro"
+succor_coords = Vector2(3537, 299)
+level_min = 5
+level_max = 30
+metadata/_custom_type_script = "uid://dpweol3y52603"

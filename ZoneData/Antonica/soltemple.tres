@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://c8usxkh1freyw"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_ua76j"]
+
+[resource]
+script = ExtResource("1_ua76j")
+short_name = "soltemple"
+zone_name = "The Temple of Solusek Ro"
+type = 1
+succor_coords = Vector2(269, 8)
+level_min = 0
+level_max = 0
+metadata/_custom_type_script = "uid://dpweol3y52603"

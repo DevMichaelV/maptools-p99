@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://bv8jsthhx8a05"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_po4fe"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="2_r5qg6"]
+
+[resource]
+script = ExtResource("2_r5qg6")
+short_name = "cobaltscar"
+zone_name = "Cobalt Scar"
+continent = 5
+era = 2
+respawn_time = 1200
+succor_coords = Vector2(-939, 895)
+level_ranges = Array[String](["35-60+"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

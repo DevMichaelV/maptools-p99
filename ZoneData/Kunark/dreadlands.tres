@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://387cyuqfydkl"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_mub8q"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_qhj5f"]
+
+[resource]
+script = ExtResource("1_qhj5f")
+short_name = "dreadlands"
+zone_name = "Dreadlands"
+continent = 4
+era = 1
+respawn_time = 400
+succor_coords = Vector2(2806, 9565)
+level_ranges = Array[String](["35-50+"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

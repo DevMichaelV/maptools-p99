@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://cl2c2gu2sptv1"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_1rak5"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="2_vjwjd"]
+
+[resource]
+script = ExtResource("2_vjwjd")
+short_name = "frozenshadow"
+zone_name = "Tower of Frozen Shadow"
+continent = 5
+era = 2
+type = 1
+respawn_time = 1200
+succor_coords = Vector2(120, 200)
+level_ranges = Array[String](["26-51"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

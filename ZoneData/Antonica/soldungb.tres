@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://6ebhwh8n5gnn"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_48k8n"]
+
+[resource]
+script = ExtResource("1_48k8n")
+short_name = "soldungb"
+zone_name = "Nagafen's Lair"
+type = 1
+succor_coords = Vector2(-424, -263)
+level_min = 40
+level_max = 55
+metadata/_custom_type_script = "uid://dpweol3y52603"

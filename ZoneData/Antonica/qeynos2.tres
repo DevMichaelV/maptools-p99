@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://c4qr1y3y1jsn6"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_dfa0t"]
+
+[resource]
+script = ExtResource("1_dfa0t")
+short_name = "qeynos2"
+zone_name = "North Qeynos"
+succor_coords = Vector2(678, 114)
+metadata/_custom_type_script = "uid://dpweol3y52603"

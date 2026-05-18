@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://ib0dt285d685"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_3w0py"]
+
+[resource]
+script = ExtResource("1_3w0py")
+short_name = "gfaydark"
+zone_name = "Greater Faydark"
+continent = 1
+succor_coords = Vector2(-20, 10)
+level_max = 12
+metadata/_custom_type_script = "uid://dpweol3y52603"

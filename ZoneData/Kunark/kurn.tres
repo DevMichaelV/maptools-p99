@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://d32d0akofveyf"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_6jduu"]
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_umptn"]
+
+[resource]
+script = ExtResource("1_6jduu")
+short_name = "kurn"
+zone_name = "Kurn's Tower"
+continent = 4
+era = 1
+type = 1
+respawn_time = 1100
+succor_coords = Vector2(-265, 20)
+level_ranges = Array[String](["10-25"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

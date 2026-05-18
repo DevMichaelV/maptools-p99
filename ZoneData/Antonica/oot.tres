@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://dkm5hy5fplx8j"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_qh8w0"]
+
+[resource]
+script = ExtResource("1_qh8w0")
+short_name = "oot"
+zone_name = "Ocean of Tears"
+succor_coords = Vector2(390, -9200)
+level_min = 9
+level_max = 30
+metadata/_custom_type_script = "uid://dpweol3y52603"

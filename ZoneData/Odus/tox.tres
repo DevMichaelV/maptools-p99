@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://cw132p81ryujr"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_srdfp"]
+
+[resource]
+script = ExtResource("1_srdfp")
+short_name = "tox"
+zone_name = "Toxxulia Forest"
+continent = 2
+succor_coords = Vector2(2295, 203)
+level_max = 10
+metadata/_custom_type_script = "uid://dpweol3y52603"

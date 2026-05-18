@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://bg53eibjenjqu"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_74ydw"]
+
+[resource]
+script = ExtResource("1_74ydw")
+short_name = "steamfont"
+zone_name = "Steamfont Mountains"
+continent = 1
+succor_coords = Vector2(159, -273)
+level_max = 35
+metadata/_custom_type_script = "uid://dpweol3y52603"

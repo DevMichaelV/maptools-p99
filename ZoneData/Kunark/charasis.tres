@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://bmq1higo4lhs8"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_kbdf0"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_p8udk"]
+
+[resource]
+script = ExtResource("1_p8udk")
+short_name = "charasis"
+zone_name = "Howling Stones"
+continent = 4
+era = 1
+type = 1
+respawn_time = 1230
+succor_coords = Vector2(0, 0)
+level_ranges = Array[String](["50+"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

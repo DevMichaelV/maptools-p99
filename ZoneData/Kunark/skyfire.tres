@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://bjr6re8bey50w"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_as61k"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_j1far"]
+
+[resource]
+script = ExtResource("1_j1far")
+short_name = "skyfire"
+zone_name = "Skyfire Mountains"
+continent = 4
+era = 1
+succor_coords = Vector2(-1140, -4290)
+level_ranges = Array[String](["40-60+"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

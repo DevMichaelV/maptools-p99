@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://cp3qrsnyd8h31"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_bm0mt"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="2_pj0ta"]
+
+[resource]
+script = ExtResource("2_pj0ta")
+short_name = "kael"
+zone_name = "Kael Drakkel"
+continent = 5
+era = 2
+type = 1
+respawn_time = 1680
+succor_coords = Vector2(-250, -500)
+level_ranges = Array[String](["30-60+"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

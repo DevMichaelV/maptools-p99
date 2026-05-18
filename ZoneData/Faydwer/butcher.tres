@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://d0vp4ofohk63c"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_5idia"]
+
+[resource]
+script = ExtResource("1_5idia")
+short_name = "butcher"
+zone_name = "Butcherblock Mountains"
+continent = 1
+succor_coords = Vector2(2550, -700)
+level_max = 35
+metadata/_custom_type_script = "uid://dpweol3y52603"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://dn7kbhscfjyy0"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_r3050"]
+
+[resource]
+script = ExtResource("1_r3050")
+short_name = "grobb"
+zone_name = "Grobb"
+succor_coords = Vector2(-100, 0)
+metadata/_custom_type_script = "uid://dpweol3y52603"

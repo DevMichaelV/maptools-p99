@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://xxq16avngjwi"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_8thdq"]
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_kes5u"]
+
+[resource]
+script = ExtResource("1_8thdq")
+short_name = "warslikswood"
+zone_name = "Warsliks Woods"
+continent = 4
+era = 1
+respawn_time = 400
+succor_coords = Vector2(-1429, -468)
+level_ranges = Array[String](["1-30+"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

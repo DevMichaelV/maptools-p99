@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://uj8xb5iimgts"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_pilom"]
+
+[resource]
+script = ExtResource("1_pilom")
+short_name = "erudsxing"
+zone_name = "Erud's Crossing"
+continent = 2
+succor_coords = Vector2(-1767, 795)
+level_min = 5
+level_max = 15
+metadata/_custom_type_script = "uid://dpweol3y52603"

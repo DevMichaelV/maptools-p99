@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://u2xj7ljaquoq"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_hmsvh"]
+
+[resource]
+script = ExtResource("1_hmsvh")
+short_name = "lakerathe"
+zone_name = "Lake Rathetear"
+succor_coords = Vector2(4183, 1213)
+level_min = 15
+level_max = 35
+metadata/_custom_type_script = "uid://dpweol3y52603"

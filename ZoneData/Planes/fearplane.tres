@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://cp0vpo0p0uk2h"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_8r6au"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="2_qjnbc"]
+
+[resource]
+script = ExtResource("2_qjnbc")
+short_name = "fearplane"
+zone_name = "Plane of Fear"
+continent = 3
+succor_coords = Vector2(-1139, 1282)
+level_ranges = Array[String](["48+"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

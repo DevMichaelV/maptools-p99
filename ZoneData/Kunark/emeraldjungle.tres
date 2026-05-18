@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://codr6wj33ykpn"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_v4n4h"]
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_yqcsx"]
+
+[resource]
+script = ExtResource("1_v4n4h")
+short_name = "emeraldjungle"
+zone_name = "Emerald Jungle"
+continent = 4
+era = 1
+respawn_time = 400
+succor_coords = Vector2(-1223, 4648)
+level_ranges = Array[String](["35-45"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

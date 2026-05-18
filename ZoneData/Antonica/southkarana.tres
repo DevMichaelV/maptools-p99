@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://bh03tag4mo4cp"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_nxqqy"]
+
+[resource]
+script = ExtResource("1_nxqqy")
+short_name = "southkarana"
+zone_name = "Southern Plains of Karana"
+succor_coords = Vector2(2348, 1294)
+level_min = 15
+level_max = 35
+metadata/_custom_type_script = "uid://dpweol3y52603"

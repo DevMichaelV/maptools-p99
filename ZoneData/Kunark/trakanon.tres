@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://c2ci243vy2a1h"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_vcdhq"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_vwi4l"]
+
+[resource]
+script = ExtResource("1_vwi4l")
+short_name = "trakanon"
+zone_name = "Trakanon's Teeth"
+continent = 4
+era = 1
+respawn_time = 400
+succor_coords = Vector2(3868, 1486)
+level_ranges = Array[String](["30-55"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

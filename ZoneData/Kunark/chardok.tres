@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://cah8xjrxy58ts"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_8rqcy"]
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_o7nee"]
+
+[resource]
+script = ExtResource("1_8rqcy")
+short_name = "chardok"
+zone_name = "Chardok"
+continent = 4
+era = 1
+type = 1
+respawn_time = 1080
+succor_coords = Vector2(119, 859)
+level_ranges = Array[String](["50+"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

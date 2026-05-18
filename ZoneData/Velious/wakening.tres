@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://dqn6uovnnphdi"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_i0c7a"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="2_tx82b"]
+
+[resource]
+script = ExtResource("2_tx82b")
+short_name = "wakening"
+zone_name = "The Wakening Lands"
+continent = 5
+era = 2
+respawn_time = 870
+succor_coords = Vector2(-673, -5000)
+level_ranges = Array[String](["33-60+"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

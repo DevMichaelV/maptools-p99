@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://cxkxrhrewt2mm"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_bwqgx"]
+
+[resource]
+script = ExtResource("1_bwqgx")
+short_name = "soldunga"
+zone_name = "Solusek's Eye"
+type = 1
+succor_coords = Vector2(-476, -486)
+level_min = 20
+level_max = 40
+metadata/_custom_type_script = "uid://dpweol3y52603"

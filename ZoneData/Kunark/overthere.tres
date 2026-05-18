@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://dud63lxtf6vnx"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_3wkyw"]
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_ftvxp"]
+
+[resource]
+script = ExtResource("1_3wkyw")
+short_name = "overthere"
+zone_name = "The Overthere"
+continent = 4
+era = 1
+respawn_time = 640
+succor_coords = Vector2(-3500, 1450)
+level_ranges = Array[String](["20-40+", "50+ (pit)"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

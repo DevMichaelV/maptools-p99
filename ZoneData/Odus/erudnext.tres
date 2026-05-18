@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://depll7i8f2so0"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_s47w4"]
+
+[resource]
+script = ExtResource("1_s47w4")
+short_name = "erudnext"
+zone_name = "Erudin"
+continent = 2
+succor_coords = Vector2(109, -309)
+metadata/_custom_type_script = "uid://dpweol3y52603"

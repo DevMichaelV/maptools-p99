@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://cxbdxbgbgam3a"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_xlp0i"]
+
+[resource]
+script = ExtResource("1_xlp0i")
+short_name = "neriakd"
+zone_name = "Neriak Palace"
+type = 1
+metadata/_custom_type_script = "uid://dpweol3y52603"

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://c2csjex2w7oee"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_7ajbu"]
+
+[resource]
+script = ExtResource("1_7ajbu")
+short_name = "beholder"
+zone_name = "Gorge of King Xorbb"
+succor_coords = Vector2(-513, -22)
+level_min = 8
+level_max = 25
+metadata/_custom_type_script = "uid://dpweol3y52603"

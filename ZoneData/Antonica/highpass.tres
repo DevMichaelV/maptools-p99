@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://bpsitr5gghmtu"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_mps1u"]
+
+[resource]
+script = ExtResource("1_mps1u")
+short_name = "highpass"
+zone_name = "Highpass Hold"
+succor_coords = Vector2(-14, -104)
+level_min = 9
+level_max = 22
+metadata/_custom_type_script = "uid://dpweol3y52603"

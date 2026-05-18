@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://cuufittemir6e"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_5nfs8"]
+
+[resource]
+script = ExtResource("1_5nfs8")
+short_name = "crushbone"
+zone_name = "Crushbone"
+continent = 1
+succor_coords = Vector2(-644, 158)
+level_min = 5
+level_max = 20
+metadata/_custom_type_script = "uid://dpweol3y52603"

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://c2xilg1ctojht"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_mkilq"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="2_8q1la"]
+
+[resource]
+script = ExtResource("2_8q1la")
+short_name = "templeveeshan"
+zone_name = "Temple of Veeshan"
+continent = 5
+era = 2
+type = 1
+succor_coords = Vector2(-2086, -499)
+level_ranges = Array[String](["60+"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

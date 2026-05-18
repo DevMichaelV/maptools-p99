@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://ybklpshduuhe"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_iuurv"]
+
+[resource]
+script = ExtResource("1_iuurv")
+short_name = "paineel"
+zone_name = "Paineel"
+continent = 2
+succor_coords = Vector2(800, 200)
+metadata/_custom_type_script = "uid://dpweol3y52603"

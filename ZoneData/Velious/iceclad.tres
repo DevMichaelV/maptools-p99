@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://5b2wfwlsupyy"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_rm6sv"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="2_v4f8m"]
+
+[resource]
+script = ExtResource("2_v4f8m")
+short_name = "iceclad"
+zone_name = "Iceclad Ocean"
+continent = 5
+era = 2
+respawn_time = 400
+succor_coords = Vector2(5330, 340)
+level_ranges = Array[String](["30-40"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://biw4n8i3sto4y"]
+
+[ext_resource type="Script" uid="uid://djuqgpmj1ynp3" path="res://Components/MapView2D/map_view_2d.gd" id="1_ktnf7"]
+[ext_resource type="PackedScene" uid="uid://cwkunskt3p8o2" path="res://Components/PlayerIcon/PlayerIcon.tscn" id="2_83bwb"]
+
+[node name="MapView2D" type="Node2D" unique_id=579953043]
+script = ExtResource("1_ktnf7")
+
+[node name="PlayerIcon" parent="." unique_id=553249587 instance=ExtResource("2_83bwb")]

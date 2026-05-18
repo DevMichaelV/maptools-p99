@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://cfp27hfmk1mgf"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_0t4dv"]
+
+[resource]
+script = ExtResource("1_0t4dv")
+short_name = "kedge"
+zone_name = "Kedge Keep"
+continent = 1
+type = 1
+succor_coords = Vector2(14, 100)
+level_min = 32
+level_max = 50
+metadata/_custom_type_script = "uid://dpweol3y52603"

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://deu6msh5x28h5"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_rl6ny"]
+
+[resource]
+script = ExtResource("1_rl6ny")
+short_name = "feerrott"
+zone_name = "The Feerrott"
+succor_coords = Vector2(1091, 902)
+level_max = 40
+metadata/_custom_type_script = "uid://dpweol3y52603"

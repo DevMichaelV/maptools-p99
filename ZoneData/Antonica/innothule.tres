@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://3v5mrfe7jis"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_7j7bi"]
+
+[resource]
+script = ExtResource("1_7j7bi")
+short_name = "innothule"
+zone_name = "Innothule Swamp"
+succor_coords = Vector2(-2192, -588)
+level_max = 30
+metadata/_custom_type_script = "uid://dpweol3y52603"

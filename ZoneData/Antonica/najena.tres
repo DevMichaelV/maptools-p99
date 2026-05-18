@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://x1tvpxdk17gy"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_2j86h"]
+
+[resource]
+script = ExtResource("1_2j86h")
+short_name = "najena"
+zone_name = "Najena"
+type = 1
+succor_coords = Vector2(-13, 856)
+level_min = 8
+level_max = 35
+metadata/_custom_type_script = "uid://dpweol3y52603"

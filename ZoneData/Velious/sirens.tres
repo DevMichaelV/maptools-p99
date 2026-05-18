@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://bkya1b7d3jdhw"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_0xj2q"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="2_efnfq"]
+
+[resource]
+script = ExtResource("2_efnfq")
+short_name = "sirens"
+zone_name = "Siren's Grotto"
+continent = 5
+era = 2
+type = 1
+respawn_time = 1680
+succor_coords = Vector2(200, -25)
+level_ranges = Array[String](["50-60+"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

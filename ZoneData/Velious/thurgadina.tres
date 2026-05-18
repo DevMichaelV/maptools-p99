@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://dbmfwk20u3v1w"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_opibd"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="2_l4ofr"]
+
+[resource]
+script = ExtResource("2_l4ofr")
+short_name = "thurgadina"
+zone_name = "Thurgadin"
+continent = 5
+era = 2
+type = 1
+succor_coords = Vector2(-1222, 0)
+level_ranges = Array[String](["30-35 (caves)", "30-45 (dwarves)"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://dg7eombpm0xn4"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_lp2gc"]
+
+[resource]
+script = ExtResource("1_lp2gc")
+short_name = "mistmoore"
+zone_name = "Castle Mistmoore"
+continent = 1
+succor_coords = Vector2(-295, 123)
+level_min = 20
+level_max = 45
+metadata/_custom_type_script = "uid://dpweol3y52603"

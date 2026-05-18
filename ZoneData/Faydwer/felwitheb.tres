@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://csl37tk4bt7nc"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_u4uex"]
+
+[resource]
+script = ExtResource("1_u4uex")
+short_name = "felwitheb"
+zone_name = "South Felwithe"
+continent = 1
+succor_coords = Vector2(320, -790)
+metadata/_custom_type_script = "uid://dpweol3y52603"

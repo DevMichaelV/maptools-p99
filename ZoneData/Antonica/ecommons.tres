@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://c7u5xnallpcqc"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_0oqrj"]
+
+[resource]
+script = ExtResource("1_0oqrj")
+short_name = "ecommons"
+zone_name = "East Commonlands"
+succor_coords = Vector2(9, -1485)
+level_max = 20
+metadata/_custom_type_script = "uid://dpweol3y52603"

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://dbm1m301jjydq"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_cgr5v"]
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_xoe3x"]
+
+[resource]
+script = ExtResource("1_cgr5v")
+short_name = "swampofnohope"
+zone_name = "Swamp of No Hope"
+continent = 4
+era = 1
+succor_coords = Vector2(2761, 2945)
+level_ranges = Array[String](["1-25+"])
+metadata/_custom_type_script = "uid://dpweol3y52603"

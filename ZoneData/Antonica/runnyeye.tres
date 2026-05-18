@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://co8r1gjht2gaw"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_cp43r"]
+
+[resource]
+script = ExtResource("1_cp43r")
+short_name = "runnyeye"
+zone_name = "Runnyeye Citadel"
+type = 1
+succor_coords = Vector2(-109, -22)
+level_min = 7
+level_max = 30
+metadata/_custom_type_script = "uid://dpweol3y52603"

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://d06kf05nxnpmu"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_2ffdt"]
+
+[resource]
+script = ExtResource("1_2ffdt")
+short_name = "halas"
+zone_name = "Halas"
+metadata/_custom_type_script = "uid://dpweol3y52603"

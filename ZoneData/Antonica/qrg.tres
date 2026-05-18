@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://cqtgnura2o2nb"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_h0lst"]
+
+[resource]
+script = ExtResource("1_h0lst")
+short_name = "qrg"
+zone_name = "Surefall Glade"
+succor_coords = Vector2(-66, 137)
+metadata/_custom_type_script = "uid://dpweol3y52603"

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://g62ktabwu83c"]
+
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_1ws5r"]
+
+[resource]
+script = ExtResource("1_1ws5r")
+short_name = "neriaka"
+zone_name = "Neriak Foreign Quarter"
+type = 1
+succor_coords = Vector2(-3, 157)
+metadata/_custom_type_script = "uid://dpweol3y52603"

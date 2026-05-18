@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ZoneData" format=3 uid="uid://dssukls60twat"]
+
+[ext_resource type="Script" uid="uid://co0m1xm5ytbwe" path="res://Resources/zone_connection.gd" id="1_iivwd"]
+[ext_resource type="Script" uid="uid://dpweol3y52603" path="res://Resources/zone_data.gd" id="1_mgc6r"]
+
+[resource]
+script = ExtResource("1_mgc6r")
+short_name = "veeshan"
+zone_name = "Veeshan's Peak"
+continent = 4
+era = 1
+type = 1
+succor_coords = Vector2(-5, 1783)
+level_ranges = Array[String](["60+"])
+metadata/_custom_type_script = "uid://dpweol3y52603"
